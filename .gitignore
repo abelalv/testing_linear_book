@@ -56,6 +56,7 @@ target/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+**/.ipynb_checkpoints
 
 # IPython
 profile_default/
@@ -111,6 +112,21 @@ dmypy.json
 # Jupyter Book
 _build/
 .teachbooks/
+book/.jupyter_cache/
+
+# Trash/draft content
+book/trash/
+
+# Accidental build artifacts
+np
+plt
+
+# Session files
+copilot_session.txt
 
 # poetry files
 pyproject.toml
+
+# OS files
+.DS_Store
+Thumbs.db
